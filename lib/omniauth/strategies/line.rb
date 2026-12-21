@@ -28,11 +28,6 @@ module OmniAuth
       uid { raw_info['userId'] }
 
       info do
-        Rails.logger.info "INFO here"
-        Rails.logger.info access_token.params
-        Rails.logger.info options[:client_secret]
-        Rails.logger.info raw_info
-
         {
           name:        raw_info['displayName'],
           image:       raw_info['pictureUrl'],
